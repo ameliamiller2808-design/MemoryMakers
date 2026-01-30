@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Memory Makers India Tours & Travels</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+header {
+    background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') center/cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+header h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 20px;
+}
+.btn {
+    background: #ff9800;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+section {
+    padding: 50px 20px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.destinations {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #fafafa;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.reviews {
+    background: #f9f9f9;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+a {
+    color: #ff9800;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Memory Makers India Tours & Travels</h1>
+    <p>Creating Memories, One Journey at a Time</p><br>
+    <a href="#contact" class="btn">Get a Free Quote</a>
+</header>
+
+<section id="destinations">
+    <h2>Our Popular Destinations</h2>
+    <div class="destinations">
+        <div class="card">Kashmir</div>
+        <div class="card">Dubai</div>
+        <div class="card">Bali</div>
+        <div class="card">Thailand</div>
+        <div class="card">Singapore</div>
+        <div class="card">Malaysia</div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Memory Makers India Tours & Travels is a trusted travel company offering
+        customized domestic and international tour packages.  
+        We specialize in honeymoon trips, family vacations, group tours, and luxury holidays,
+        ensuring smooth planning and unforgettable experiences.
+    </p>
+</section>
+
+<section class="reviews">
+    <h2>What Our Clients Say</h2>
+    <div class="destinations">
+        <div class="card">⭐⭐⭐⭐⭐<br>“Amazing Kashmir trip. Everything was perfectly managed!”</div>
+        <div class="card">⭐⭐⭐⭐⭐<br>“Best Bali experience. Great support throughout the journey.”</div>
+        <div class="card">⭐⭐⭐⭐⭐<br>“Highly professional team. Will book again!”</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">
+        📞 Phone / WhatsApp: <b>+91 9056901555</b><br><br>
+        📧 Email: <b>memorymakersindia@gmail.com</b><br><br>
+        📍 India | Domestic & International Tours<br><br>
+        📲 Instagram: <a href="#">@memory_makers20</a>
+    </p>
+</section>
+
+<footer>
+    © 2026 Memory Makers India Tours & Travels | All Rights Reserved
+</footer>
+
+</body>
+</html>
+
